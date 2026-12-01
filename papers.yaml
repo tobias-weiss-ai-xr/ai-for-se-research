@@ -11311,3 +11311,490 @@ papers:
     taking the exam within a Company you may be referred to their Corporate office where they will register the exam for you,
     as well as prov'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'The language of sound search: Examining User Queries in Audio Search Engines (supplementary materials)'
+  date: 2024-10
+  url: https://doi.org/10.5281/zenodo.13622536
+  category: application
+  subcategory: ''
+  authors:
+  - Benno Weck
+  - Frederic Font
+  abstract: 'Overview This dataset accompanies the paper titled "The Language of Sound Search: Examining User Queries in Audio
+    Search Engines." The study investigates user-generated textual queries within the context of sound search engines, which
+    are commonly used for applications such as foley, sound effects, and general audio retrieval. The paper addresses the
+    gap in current research regarding the real-world needs and behaviors of users when designing text-based audio retrieval
+    systems. By analyzing search queries collected from two sources — a custom survey and Freesound query logs — the study
+    provides insights into user behavior in sound search contexts. Our findings reveal that users tend to formulate longer
+    and more detailed queries when not constrained by existing systems, and that both survey and Freesound queries are predominantly
+    keyword-based. This dataset contains the raw data collected from the survey and annotations of Freesound query logs. Files
+    in This Dataset The dataset includes the following files: participants.csvContains data from the survey participants.
+    Columns: id: A unique identifier for each participant. fluency: Self-reported English language proficiency. experience:
+    Whether the participant has used online sound libraries before. passed_instructions: Boolean value indicating whether
+    the participant advanced past the instructions page in the survey. annotations.csvContains annotations of the survey responses,
+    detailing the participants'' interaction with the sound search tasks. Columns: id: A unique identifier for each annotation.
+    participant_id: Links to the participant’s ID in participants.csv. stimulus_id: Identifier for the stimulus presented
+    to the participant (audio, image, or text description). stimulus_type: The type of stimulus (audio, image, text). audio_result_id:
+    Identifier for the hypothetical audio result presented during the search task. query1: Initial search query submitted
+    based on the stimulus. query2: Refined search query after seeing the hypothetical search result. aspects1: Aspects considered
+    important when formulating the initial query. aspects2: Aspects considered important when refining the query. result_relevance:
+    Participant''s rating of the hypothetical search result''s relevance. time: Time taken to complete the search task. freesound_queries_annotated.csvContains
+    annotated Freesound search queries. Columns: query: Text of the search query submitted to Freesound. count: The number
+    of times the specific query was submitted. topic: Annotated topic of the query, based on an ontology derived from AudioSet,
+    with an additional category, Other, which includes non-English queries and NSFW-related content. survey_stimuli_data.zipThis
+    ZIP file contains three CSV files corresponding to the three stimulus types used in the survey: Audio stimuli: Categorized
+    sound recordings presented to participants. Image stimuli: Annotated images that prompted sound-related queries. Text
+    stimuli: Summarized descriptions of sounds provided to participants. More details on the stimuli and the survey methodology
+    can be found in the accompanying paper. Citation If you use this dataset in your research, please cite the corresponding
+    paper: B. Weck and F. Font, ‘The Language of Sound Search: Examining User Queries in Audio Search Engines’, in Proceedings
+    of the Detection and Classification of Acoustic Scenes and Events 2024 Workshop (DCASE2024), Tokyo, Japan, Oct. 2024,
+    pp. 181–185. @inproceedings{Weck2024, author = "Weck, Benno and Font, Frederic", title = "The Language of Sound Search:
+    Examining User Queries in Audio Search Engines", booktitle = "Proceedings of the Detection and Classification of Acoustic
+    Scenes and Events 2024 Workshop (DCASE2024)", address = "Tokyo, Japan", month = "October", year = "2024", pages = "181--185"
+    }'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'How I Passed the AZ-800 Certification: My Real Study Experience with CERTIFICATION EXAM'
+  date: 2026-05
+  url: https://doi.org/10.5281/zenodo.20074296
+  category: application
+  subcategory: ''
+  authors:
+  - Patricia Brown
+  abstract: 'I previously gained experience over the past 15 years being an IT Systems Administrator and now work mostly in
+    Azure. My day-to-day responsibilities involve the operations between Azure and traditional Windows Server operations.
+    As part of my daily responsibilities, I am responsible for operating Active Directory, Domain Name Services (DNS), File
+    Servers, Virtual Servers, Backup Routines and an ever-growing amount of Hybrid Workloads with Azure. This is what proved
+    to me as a motivating reason for taking the AZ-800 Exam. It was not simply an opportunity to earn another Certification
+    that I could add to my LinkedIn profile, but it also allows me to demonstrate that I have the skills necessary to be able
+    to maintain and manage a Windows Server in a Hybrid environment where there is still significant dependency on on-premise
+    infrastructure while regularly Managing Azure Virtual Machines, Azure Arc, and Hybrid Identity also form part of my daily
+    responsibilities. AZ-800 is the "Administering Windows Server Hybrid Core Infrastructure" Exam, which also is part of
+    the Microsoft Certified: Windows Server Hybrid Administrator Associate Certification. As stated by Microsoft, this certification
+    is designed for Administrators that will be configuring and managing Windows Server workloads across on-premise, hybrid,
+    and Azure Cloud environments, and requires passing both the AZ-800 Exam and AZ-801 Exam to receive Associate Level Certification.
+    Preparing for the AZ-800 was significantly longer and difficult than I originally thought. The most significant factor
+    was not spending additional amounts of time reading theory; however, I did spend significant amounts of time taking CERTIFICATION
+    EXAM Quiz type quizzes so that I could easily identify areas in which I had weaknesses, understand the rationale behind
+    why an answer was correct and to identify mistakes I had made under high-pressure testing conditions. In conclusion, I
+    am going to provide a concise breakdown of my preparation for the AZ-800 Exam along with identifying areas that were not
+    only confusing but beneficial to me, as well as how I would go about preparing for the AZ-800 Exam if I had to retake
+    it. My starting point before AZ-800 I already had prior hands-on experience of using Windows Server as I had already been
+    certified prior to beginning my studies for AZ-800. In particular, I had experience with domain controllers, Group Policies,
+    DNS zones, DHCP, file shares, Hyper-V and had also worked with some Azure virtual machines. Additionally, I had worked
+    with Azure AD Connect which is now known as Microsoft Entra Connect and had done some basic hybrid administrative tasks
+    prior to taking my certification examinations. While these previous experiences were helpful during my preparations for
+    the AZ-800 exam; they did not help as much as I had originally anticipated. The AZ-800 exam not only tests your overall
+    knowledge of Windows Server; it tests your understanding of how Windows Server fits within a hybrid management model.
+    The Microsoft Study Guide has content covering such topics as Active Directory Domain Services, both on-premises and in
+    the Cloud, Windows Server application workloads, both in on-premises and in Hybrid, Virtual Machines and Containers, Hybrid
+    Nuances Around Networking and Storage/File Services; so there is a broad expanse of content to rely on in order to prepare
+    for the AZ-800 exam. I found the exam required me to think about multiple layers at once as one question could be about
+    a Domain Controller Issue and all of the sudden more than one question would arise from Azure IaaS, DNS Resolution, Networking,
+    Storage Migration, etc. I easily identified the differences with the way I had been studying previously compared to preparing
+    for the AZ-800 to understand why this examination was different than prior examinations I had taken for Windows Server.
+    The reality of the AZ-800 exam The AZ-800 exam is a Microsoft certification exam. It is part of the Windows Server Hybrid
+    Administrator Associate''s track, which is intended for individuals who manage Windows Server workloads both on-premises
+    (on-site) and in Azure (cloud). While there are no formal prerequisites for taking the AZ-800 exam (such as one would
+    have for attending an accredited university course), the audience for the AZ-800 has a good understanding of Windows Server
+    administration and Hybrid Infrastructure. In addition to Azure, the official study materials and the lists of "official"
+    practice tests include many knowledge areas within these two environments (Windows Admin Center, PowerShell, Azure Arc,
+    IaaS Virtual Machine administration, etc.). The passing score is another significant item of note. In general with regard
+    to Microsoft certification exams, a scaled score system is utilized, and according to the AZ-800 study guide, the passing
+    scaled score is 700. This does NOT mean that 700 is equivalent to 70% of the available points as one would assume based
+    on a traditional syllabus or scoring system. Instead, Microsoft uses a scaled score, and based on this I used "700" as
+    my target, but focused on consistent readiness across the various Testing Domains and not how many individual questions
+    I answered correctly or what percentage of available points were awarded. Exam status, replacement, and what I verified
+    I checked Microsoft’s official certification page and found out that AZ-800 was still being shown as a Microsoft Learn
+    exam. The certification path for it is the Microsoft Certified: Windows Server Hybrid Administrator Associate, and AZ-800
+    is one of two exams (along with AZ-801) you must pass to become certified. I could not find any definitively verified
+    public replacement exam sources, and typically Microsoft will update their retirement information, exam pages, and certification
+    paths over time, so I would want to check the AZ-800 page on Microsoft Learn before booking. This is important, because
+    sometimes Microsoft will make changes to required skills, change exam names, or adjust retirement dates without much notice
+    to candidates who do not frequently check the official site. In my case, I relied on blogs and prep sites for help with
+    studying, but treated Microsoft Learn as the only definitive source for exam status, required skills, and scheduling information.
+    How the exam is delivered and scheduled Microsoft Learn provides a route for scheduling certification exams. Microsoft
+    uses Pearson VUE for many certification exams; you should check with your country and that there are exam centres in Canada
+    to verify today’s test. You will likely be able to take a Microsoft certification exam either at an online testing facility
+    or at a Pearson VUE testing facility. The links provided below will help you navigate the process of registering for an
+    online exam or test delivery. I chose to take my exam online because I saved time, but I had to prepare my room by removing
+    everything from my desk and checking my webcam, testing my internet connection, and logging in ahead of time. Although
+    online delivery has an advantage because it saves time for travelling; it has a different type of pressure while you are
+    physically taking the test. When taking your Microsoft certification exam at Pearson VUE, you can limit your search to
+    the available testing centres by entering your city of residence, i.e. Milan, London, Delhi, New York or another major
+    city. I do not believe you can always assume that specific test centers will be available for certification testing; as
+    test slots change. Exam cost and regional pricing Exam costs for Microsoft vary by region or nation, and will be listed
+    as part of the official scheduling process. Common Microsoft exam prices will most likely be noted here by some third
+    party training web sites, which normally reference USD price of ~ USD 165 for role based exams; however for scheduling
+    reasons, I would trust that the Microsoft scheduling screen is your source of truth for scheduled exams because factors
+    such as tax, currency, region, discounts, vouchers, student pricing, coupon codes and exam replay bundles will be variable.
+    This is one area where I did not make guesses; before reserving my examination time, I verified my Microsoft account referenced
+    price, confirmed the appointment type and chose a specific date related to the examination. In addition, AZ-800 is typically
+    scheduled continuously through available appointments rather than on a fixed global exam date, making it much easier to
+    plan your time as AZ-800 exams are only scheduled when my practice scores are consistent for at least 7 days. What AZ-800
+    really tests According to the official AZ-800 study guide, the exam consists of different technical domains: 1) Deploy,
+    manage and support Active Directory Domain Services (AD DS) 2) Deploy, manage and support Windows Server and hybrid/partner
+    workloads 3) Manage virtual machine (VM) and container workloads 4) Implement hybrid networks 5) Manage storage and file
+    services. To simplify, I felt the exam tested you on 5 separate skill sets: 1) Are you capable of using Azure Active Directory
+    to support identity management across on-premises and cloud environments? 2) Are you able to administer workload(s) running
+    on Windows Server using multiple modern hybrid tools? 3) Can you manage compute workloads (VMs and Containers)? 4) Do
+    you understand networking between on-premises (local) and Azure? 5) Are you able to manage file services, storage migration
+    and storage security? Another challenge I had was that the exam did not cover topics in isolation as much as I expected.
+    For example, a test question regarding storage could contain identity related items. A question on networking may include
+    Azure Virtual Networks. A question on domain services may require consideration of managing in cloud instead of managing
+    in/on-premises solutions. This is why I stopped studying for each domain/topic separately. The mistakes I ma'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Society for Education in Anesthesia: Supporting, Enriching, and Advancing Anesthesia Education'
+  date: 2025-08
+  url: https://doi.org/10.1097/01.asm.0001162288.48852.91
+  category: application
+  subcategory: ''
+  authors:
+  - Carol Ann B. Diachun
+  abstract: 'In today''s rapidly evolving health care landscape, anesthesia educators face unprecedented challenges. Financial
+    constraints in academic medicine, increased clinical productivity demands, and diminished protected teaching time create
+    an environment where we''re constantly asked to do more with less. The integration of artificial intelligence, changing
+    accreditation requirements, and evolving health care delivery models further complicate our educational mission. It is
+    precisely during such challenging times that the Society for Education in Anesthesia (SEA) demonstrates its greatest value
+    as a professional home for all who teach. Our mission is clear and purposeful: To Support, Enrich, and Advance anesthesia
+    education and those who teach. These are not just words; they are the values that drive every initiative, committee, and
+    meeting we host. SUPPORT: A thriving community for educators SEA provides robust support systems that empower educators
+    at every stage of their careers. Whether you''re a seasoned program director or just beginning your journey in education,
+    SEA offers the resources, connections, and encouragement you need to thrive. We are committed to fostering a culture of
+    well-being, mentorship, and collegiality. Promoting well-being in educational environments The Well-being Committee, led
+    by Drs. Lauren Licatino and Teeda Pinyavat, has developed a compelling vision “to cultivate a supportive and thriving
+    community where the well-being of anesthesiology learners, practicing anesthesiologists, and educators is prioritized,
+    fostering resilience, professional growth, and personal fulfillment.” The committee has introduced engaging activities
+    at SEA meetings, including coloring books, posters, and fidget toys, with plans to expand these offerings. Their workshops,
+    such as “Well-being on a Dime,” provide practical strategies for maintaining balance in a demanding profession. Their
+    ongoing projects include a writing group focused on well-being, newsletter content development, a well-being journal club
+    launching in September 2025, and a website redesign with content specifically geared toward anesthesia education well-being.
+    The committee is also forging connections with the new SEA Coaching Task Force to develop integrated approaches to educator
+    wellness and professional development. Personalized coaching for professional growth Our new Coaching Task Force, cochaired
+    by Drs. Karen Souter and Aileen Adriano, has generated tremendous interest, with over 20 members joining at its inception.
+    The task force is developing an innovative group coaching program to be launched at the fall 2025 meeting, with participants
+    committing to a series of sessions spanning six to eight months – two virtual and one at the spring 2026 meeting. This
+    sustained engagement model and group coaching structure enhances accountability and significantly increases the likelihood
+    of successfully advancing projects and achieving professional goals. The program will focus on key themes in academic
+    anesthesiology, such as professional development, academic promotion, well-being/resilience, and residency program leadership.
+    Comprehensive faculty development The Faculty Development Committee, under the leadership of Drs. David Young and Titilopemi
+    Aina, offers multifaceted support for educators at all career stages. They have established a society-based mentorship
+    program for anesthesiology educators, providing structured guidance for professional advancement. For over a decade, they
+    have provided personalized and confidential feedback in teaching skills to meeting faculty through the SEA Peer Coaching
+    Program. The committee provides direct support for career advancement through academic promotion workshops and the popular
+    “Practical Tips for Promotion” section in our newsletter, which offers advice on topics from time management to building
+    your professional network. They also create faculty development topics that satisfy ACGME requirements, ensuring that
+    members can meet regulatory standards while enhancing their teaching abilities. A growing community of dedicated educators
+    As reported by Dr. Meredith Kingeter, chair of the Membership Committee, our membership has reached a five-year high,
+    with 820 members – an 18% growth over four years. This thriving network means more colleagues who understand your challenges
+    and are eager to share solutions. The committee is focusing on strategic outreach efforts to increase SEA''s visibility
+    and accessibility, particularly targeting newer programs and younger faculty. This outreach ensures a dynamic, diverse
+    membership that represents the full spectrum of anesthesiology education. Belonging through IMPACT Led by Drs. Tracey
+    Straker and Herodotos Ellinas, the work of the IMPACT Committee is woven through all of SEA''s initiatives, ensuring we
+    foster a respectful and collaborative environment that supports fairness in health care access and outcomes. Their acronym
+    – standing for Influence, Mentorship, Partnership, Accountability, Collegiality, and Transformation – emphasizes our commitment
+    to thoughtful inquiry, supporting underserved learners, creating collaborative partnerships, sharing knowledge, embracing
+    continuous learning, and implementing transparent strategies for positive change. The committee''s experienced educators
+    develop curricula, co-lead workshops, engage in panel discussions, and create educational aids that enhance belonging
+    across all aspects of anesthesia education. ENRICH: Elevating the quality of education SEA provides cutting-edge resources
+    and opportunities that enrich your teaching practice and deepen your expertise. Transformative educational meetings Our
+    biannual meetings, coordinated by the Educational Meetings Committee, are cornerstones of professional development. Led
+    by Drs. Kristin Ondecko Ligda and Barbara Orlando, the committee ensures successful events through meticulous advance
+    planning and program oversight and the selection of meeting locations years in advance with considerations for accessibility,
+    facilities, regional representation, and cost-effectiveness. Program chairs and meeting hosts select themes that align
+    with SEA''s mission and address emerging trends in anesthesia education. To ensure continuity and quality, the committee
+    has developed a standardized “Meeting Planning Toolkit” with templates and timelines to support incoming program chairs.
+    They also actively solicit topics and potential speakers from SEA members to ensure an inclusive planning process. Join
+    us for our Fall 2025 Meeting in Chicago, themed “From Novice to Expert: Cultivating Excellence in Anesthesia Training,”
+    and our Spring 2026 Meeting in St. Louis, which is focused on “Beyond the Anesthesia Machine: Finding Your Professional
+    Purpose.” These gatherings will provide unparalleled opportunities for networking, skill development, and exposure to
+    innovative educational approaches. Harnessing technology for educational excellence The Advancement of Technology in Education
+    Committee, led by Drs. David Stahl and Marc Sherwin, keeps members at the forefront of educational innovation. Building
+    on the success of their fall 2024 workshop “The Future of Productivity: How the Busy Clinician Educator Can Use AI to
+    Their Advantage,” they''ve launched a Virtual Mini-Workshop series focused on artificial intelligence in medical education.
+    Their first offering, “AI-Powered Presentations: Create Stunning Slides in Minutes,” has been followed by “Flipping the
+    Classroom with AI: Smart Study Guides & Engaging Podcasts.” For fall 2025, the committee is collaborating with the Simulation
+    Committee on “Bring Your Best Game: Enhance Your Didactics With Educational Technology.” The committee also produces the
+    popular “PDs@SEA” podcast, which bridges the gap between educators and learners in anesthesiology. This accessible format
+    allows busy clinician educators to stay current with educational trends while on the go. Comprehensive education resources
+    The Graduate Medical Education Committee continues to manage a thriving Program Director/Associate Program Director Facebook
+    group with over 215 members and 200+ monthly interactions. This protected platform allows program leadership to share
+    ideas and best practices. The committee has also distributed a shareable Resident-as-Teacher curriculum specifically designed
+    for anesthesia trainees. Under the leadership of Drs. Emily Stebbins and Maurice “Frankie” Joyce, the committee is developing
+    a guidebook for new program directors and working with the Association of Anesthesiology Core Program Directors on jointly
+    presented new program director workshops at the fall 2025 SEA and Society of Academic Associations of Anesthesiology and
+    Perioperative Medicine (SAAAPM) meetings. The Medical Student Education Committee, now led by Drs. Christine Vo and Rebecca
+    Nause-Osthoff, focuses on providing resources for faculty involved in undergraduate medical education. They have created
+    a virtual anesthesia bootcamp to prepare senior medical students for anesthesiology rotations, featuring asynchronous
+    prereading materials and interactive sessions led by faculty, with recordings published on YouTube for broader access.
+    They have published results from a multi-institutional survey on medical student advising and expanded the medical student
+    curriculum in ASA''s Anesthesia Toolbox.A highlight for 2025 is the Medical Student Clerkship Director Path Pilot at the
+    SAAAPM meeting in Chicago on November 7. This dedicated afternoon session will bring together leaders in medical student
+    education to discuss advising, curricular considerations, and professional development paths for faculty involved in medical
+    student education. Cutting-edge simulation approaches The Simulation Committee, led by Drs. Garrett Burnett and Jeffrey
+    Huang, is exploring cutting-edge trends in simulation-based education. These include extended reality (virtual reality,
+    augmented reality, mixed reality) applications for both procedural skills and scenario management, enabling educators
+    to create immersive learning experiences. The committee is also exploring the use of AI to assist educators in developing
+    simulation scenarios and creating virtual avatars for standardized patient interactions. This reduces the resource burden
+    while increasing the consistency and quality of simulation experiences. Game-based learning approaches and gamification
+    are being incorporated to enhance engagement and knowledge retention in simulation activities. Knowledge dissemination
+    through publications The Publications Committee, chaired by Dr. Onyi Onuoha, remains dedicated to providing content that
+    informs SEA members about existing programs and upcoming initiatives. Their biannual newsletter includes the president''s
+    contributions, meeting summaries, committee goals and vision statements, reflections from global health traveling fellowship
+    participants, and coaching opportunities. The committee aims to recruit active members to the society by featuring diverse
+    authors who foster excellence in patient care through education. Their newsletters provide content necessary to engage
+    current members while attracting new ones to both the society and its individual committees. Our peer-reviewed Journal
+    of Education in Perioperative Medicine has achieved remarkable success under the 15-year leadership of Drs. Jeffrey Berger
+    and David Broussard. The journal has achieved PubMed indexing, developed a talented editorial board, established formal
+    review policies, and expanded to four issues per year with international readership. Recent enhancements include new submission
+    types, best practices for addressing AI challenges, and infographics for each issue. Regular educational dialogue through
+    journal club SEA hosts a Medical Education Journal Club that meets five times a year and can be accessed through the SEA
+    website. Participation is open to anyone interested in medical education, not just SEA members. Recent topics have included
+    candidate metrics for selection to anesthesiology residency and perspectives on residency applications in the post-USMLE
+    Step 1 era. This forum, organized by Drs. Deborah Schwengel and Melissa Davidson, provides opportunities to stay current
+    with the literature and engage in scholarly discourse with colleagues around the country. ADVANCE: Shaping the future
+    of anesthesia education SEA doesn''t just respond to change – we drive it. Through forward-thinking initiatives and innovation,
+    we prepare the specialty for tomorrow''s challenges. Pioneering precision education Our new Precision Education Task Force,
+    cochaired by Drs. Larry Chu and Viji Kurup, is exploring how anesthesiology educators can use data, learning analytics,
+    and adaptive technologies to personalize medical education. This initiative aligns with the American Medical Association''s
+    recent “Transforming Lifelong Learning Through Precision Education” initiative, which is investing $12 million to support
+    precision education systems. The task force will increase awareness of precision education approaches, convene members
+    interested in data-driven strategies, share tools and frameworks for adaptive learning, support collaborative scholarship,
+    and align with national trends in competency-based education. Initial activities include a virtual kickoff meeting, interest
+    group meetings at conferences, a member survey, and workshops at upcoming SEA meetings. By aligning with these national
+    efforts, the task force positions anesthesiology educators at the forefront of this movement, fostering innovation and
+    collaboration in personalized medical education. Supporting rigorous educational research The Research Committee, led
+    by Drs. Dante Cerza and Heather Ballard, provides robust support for aspiring education investigators. Their mentorship
+    program, offered as a consultation service led by experienced researchers Drs. Fei Chen and Rachel Moquin, guides faculty
+    through the process of designing, implementing, and publishing educational research. At national meetings, “Idea Labs”
+    provide a collaborative space for participants to receive expert feedback on proposed studies from leaders in anesthesiology
+    and medical education. The committee also reviews abstracts on educational research and curricula for presentation at
+    the annual spring meeting. We recognize excellence through the Philip Liu Awards ($1,000) for innovations in research
+    and curriculum and the SEAd Sprout Awards ($500) for the best abstracts from trainees. The highlight of their work is
+    the highly competitive SEAd Grant, which offers $10,000 in funding to support junior investigators in launching their
+    research projects. Global outreach and collaboration Through initiatives like the SEA-HVO Traveling Fellowship, SEA extends
+    its educational impact globally. Senior residents approved for these fellowships spend four weeks teaching anesthesia
+    in low-resource countries, advancing anesthesia education while developing their own teaching and cultural competencies.
+    Led by the team of Drs. Odi Ehie, Rebecca Piland, Viji Kurup and Jo Davies, the Global Outreach Committee oversees and
+    maintains the multiple fellowships offered annually. Join Our Community 2025 Fall Meeting Join us on November 6, 2025,
+    at the Swissôtel in Chicago for our fall meeting themed “From Novice to Expert: Cultivating Excellence in Anesthesia Training.”
+    The meeting will feature a multitude of interactive workshops. The inaugural group coaching experience will also launch
+    at this meeting, providing a unique opportunity for sustained engagement and professional development. 2026 Spring Meeting
+    Looking ahead to April 24-26, 2026, our spring meeting will be held at the Live! by Loews in St. Louis, with the theme
+    “Beyond the Anesthesia Machine: Finding Your Professional Purpose.” This meeting will showcase outputs from our task forces
+    and committees, including precision education strategies and group coaching outcomes. 2026 Workshop on Teaching This intensive
+    faculty development program, held annually in January in Winter Park, Florida, is tailored to anesthesiologists who seek
+    to better understand education theory and its application in medical education. The four-day workshop covers foundations
+    of teaching and learning, motivating learners, cognitive load theory, evaluation and feedback, and practical teaching
+    in the OR. SEA membership provides numerous benefits, including access to valuable educational resources, discounted registration
+    at meetings, peer coaching opportunities, consultation in medical education research, and concrete demonstration to your
+    leadership of your commitment to education. As one member testifies: “I enjoy SEA because of the educational expertise
+    of anesthesiologists who share similar problems and different solutions. I love the camaraderie of physicians who are
+    passionate about being better teachers of our field of medicine, while maintaining our clinical skills. I feel inspired
+    after SEA meetings!” I invite you to join our vibrant community of educators who are dedicated to advancing anesthesia
+    education. Together, we will support each other through challenges, enrich our educational practices, and advance our
+    specialty. Visit our website at seahq.org to learn more about membership benefits and upcoming events, or reach out directly
+    to me at [email protected]. Carol Ann B. Diachun, MD, MSEd, President, Society for Education in Anesthesia, Associate
+    Dean for Graduate Medication Education, and Professor of Anesthesiology, University of Florida College of Medicine, Jacksonville,
+    Florida.'
+  venue: ASA Monitor
+- title: 'Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24461372
+  category: application
+  subcategory: ''
+  authors:
+  - instamatch365
+  abstract: 'Digital entertainment and online gaming platforms have become increasingly accessible through smartphones, tablets,
+    and desktop computers. As more people explore internet-based entertainment services, they also look for clear information
+    about registration, login procedures, mobile accessibility, account security, and website navigation. Instamatch365 is
+    a name that users may encounter while searching for online entertainment and sports-related gaming information. Whether
+    someone is discovering the platform for the first time or researching its account access process, understanding the basic
+    website structure and available information is a useful starting point. This comprehensive guide covers registration,
+    login preparation, mobile browsing, app-related information, gaming terminology, account management, privacy, customer
+    assistance, and frequently asked questions. It is designed to help readers understand the topics commonly associated with
+    Instamatch365 without making unsupported claims about features, rewards, or gaming outcomes. Before using any online gaming
+    service, visitors should review its official terms, privacy policy, eligibility requirements, and applicable local regulations.
+    Online betting and gambling can involve financial risks, and participation should only be considered where legally permitted.
+    1. Introduction to Instamatch365Online platforms provide users with access to different types of digital entertainment
+    through internet-connected devices. Depending on the service, a website may include account registration, login facilities,
+    informational pages, user dashboards, and support resources. For new visitors, understanding the purpose of a platform
+    is an important first step. Rather than immediately creating an account, users should explore the published website information
+    and learn about its policies, account requirements, and available services. Instamatch365 is a search term associated
+    with people looking for information about an online entertainment platform. Users may search for its website, account
+    access, registration instructions, mobile experience, and gaming-related information. A reliable research process begins
+    with verifying the website address. Similar-looking domains and unofficial promotional pages can sometimes create confusion.
+    Always confirm that you are visiting the intended website before entering personal information. 2. Understanding the Instamatch365
+    Registration ProcessRegistration is the process of creating an account on an online platform. Depending on the website''s
+    requirements, a registration form may request basic information such as a username, mobile number, email address, and
+    password. Before submitting any details, visitors should understand why the information is requested and how it may be
+    used. Reviewing the privacy policy and account terms can help users make informed decisions. General Registration PreparationA
+    typical online registration process may involve several stages: Open the intended website after checking its domain. Review
+    the website''s terms and eligibility requirements. Locate the registration option if one is provided. Read the information
+    requested in the registration form. Create a strong and unique password. Complete any required verification procedure.
+    Review the account conditions before proceeding. Actual registration requirements can differ between platforms. Users
+    should follow the instructions displayed on the verified website rather than relying on assumptions or unofficial tutorials.
+    Why Accurate Information MattersAccurate registration information can be important when a user needs to verify account
+    ownership or request assistance. Incorrect details may create complications during account recovery or verification. Never
+    submit sensitive personal information through suspicious links or messages. Only use verified website pages and understand
+    the applicable privacy conditions before proceeding. 3. Exploring the Instamatch365 App ExperiencePeople searching for
+    the Instamatch365 app generally want to understand mobile access, website compatibility, and the availability of an application
+    or mobile-friendly interface. Mobile accessibility has become an important part of the online experience. Many users prefer
+    smartphones because they provide convenient access to websites without requiring a desktop computer. Mobile Browser AccessA
+    mobile-friendly website should adjust its layout according to the device''s screen size. Navigation menus, text, account
+    forms, and other elements should remain readable and usable on smaller screens. Application AvailabilityBefore downloading
+    an application, users should verify whether an official application is actually offered. They should also confirm the
+    publisher, source, permissions, and compatibility requirements. Safe Download PracticesUse only verified application sources.
+    Check the application publisher before installing. Review requested permissions carefully. Avoid modified or unofficial
+    APK files. Keep your device operating system updated. Do not install files received through suspicious messages. These
+    precautions can help reduce the risks associated with downloading unknown software. 4. Instamatch365 Login: Understanding
+    Account AccessLogin is the process through which an existing account holder accesses their account using previously registered
+    credentials. Understanding basic login requirements can help users avoid common access problems. A general account login
+    process may include the following steps: Open the verified website using a secure browser. Find the account login option,
+    if available. Enter the registered username or accepted identifier. Provide the correct account password. Complete any
+    additional verification requested. Continue only after confirming that the page is genuine. Preparing Before LoginBefore
+    attempting to access an account, check your internet connection and make sure your browser is updated. Incorrect keyboard
+    settings, additional spaces, or Caps Lock can sometimes cause login errors. Protecting Login CredentialsLogin credentials
+    should remain private. Never share passwords, OTPs, or recovery codes with strangers or individuals claiming to provide
+    account assistance. If you are using a shared computer, avoid saving your credentials and remember to sign out when finished.
+    After Successful Account AccessDepending on the platform''s actual features, an account dashboard may contain profile
+    details, settings, help information, and other account-related sections. Take time to understand the available options
+    before interacting with unfamiliar features. Read relevant instructions and avoid activities that you do not fully understand.
+    5. Insta Match Live: Understanding Sports and Entertainment SearchesThe phrase Insta Match Live may be used by people
+    searching for live sports-related entertainment, match information, or online gaming terminology. Live sports information
+    is popular because many viewers want to follow sporting events as they happen. Depending on the service, sports-related
+    websites may publish match schedules, general information, scores, or other event-related details. Understanding Live
+    Match InformationWhen researching live sports information, users should consider the reliability and freshness of the
+    source. Information from unofficial websites may be delayed or inaccurate. Important Things to CheckConfirm the date and
+    time of a sporting event. Check whether information is updated regularly. Understand the difference between live information
+    and predictions. Avoid treating predictions as guaranteed outcomes. Use reliable sources when checking match-related information.
+    Sports results depend on many factors, and no prediction can guarantee the outcome of a match. Any betting-related activity
+    also requires awareness of financial risks and local legal restrictions. 6. Instamart 365: Understanding the Related Search
+    TermThe keyword Instamart 365 is another search variation that users may encounter while researching similar-sounding
+    online platform names. It is important to understand that similar words do not necessarily indicate that two services
+    are connected. Different websites, applications, and businesses can have names that look or sound alike. How to Avoid
+    Brand ConfusionBefore trusting a website or service, check its exact domain and official identity. Do not assume that
+    a search result, social media page, or third-party advertisement belongs to the same organization simply because it uses
+    similar terminology. Visitors should pay attention to: The complete website address. Published company or service information.
+    Official terms and privacy policies. Verified contact details. Application publisher information, where relevant. Careful
+    verification can help users avoid misleading websites and unrelated services. 7. Insta Mach 365: Understanding Search
+    VariationsThe search expression Insta Mach 365 represents another variation that people may enter while searching for
+    Instamatch365-related information. Online users do not always type brand names in exactly the same way. They may use spaces,
+    alternative spellings, or shortened versions while searching for account information, gaming topics, or mobile access.
+    Why Search Variations OccurSearch variations can occur for several reasons: Different typing habits. Mobile keyboard autocorrection.
+    Shortened brand expressions. Unfamiliarity with the exact spelling. Search suggestions and previously visited pages. When
+    researching a particular service, always verify the actual domain rather than relying only on a search phrase. This approach
+    helps prevent confusion between unrelated websites and makes online research more accurate. 8. InstaMach 360: Related
+    Keyword and Website AwarenessUsers searching for InstaMach 360 may be looking for related platform information using an
+    alternative spelling or shortened search expression. Different'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Editorial: The future of foods'
+  date: 2025-07
+  url: https://doi.org/10.3389/frfst.2025.1647333
+  category: application
+  subcategory: ''
+  authors:
+  - Maria Grazia Corradini
+  - Noemí Zaritzky
+  - Tatiana Koutchma
+  abstract: 'Food production systems are currently facing a redefining moment filled with challenges and opportunities with
+    the potential of rendering them more wholesome and sustainable. Thus, the future of foods can take many paths, from the
+    product itself through the expanded use of new ingredient sources (e.g., grass, microalgae, acorns, insects, etc.) or
+    by-products of the food industry (e.g., fruit pomace or brewer''s spent grains), the development and optimization of novel
+    processing technologies ( e.g., additive manufacturing, precision fermentation, cell cultures and emerging processes)
+    and the advancement of disruptive techniques for data management, integration, and food systems virtualization (e.g.,
+    machine learning, Generative AI (gen AI), large language models (LLMs) and digital twins)Looking at the future of foods
+    in a way that allows overcoming current challenges, and taking advantage of its opportunities, requires many considerations,
+    such as factoring in customisation, security, extensive digitalization, and social, environmental, economic and health
+    impacts of innovations. In particular, the development of new foods with sustainability in mind (e.g. alternative proteins)
+    must consider health benefits as well as indulgence and sensory appeal, and these factors must be weighed against the
+    cost of production processes and the ultimate cost to the consumer. Contributing articles to this timely topic explored
+    the future of our food production systems, addressing key challenges ranging from food security affected by war and the
+    political climate in grain-producing countries, or the impact of science and technology on food security in Ukraine, a
+    hub for food and grain production. They also tackled concerns raising in other developing countries, specifically related
+    to food safety practices in elderly facilities and the impact on foodborne disease outbreaks in South Africa (Tshegofatso
+    and Ntsoaki, 2023) which can be generalised and extended worldwide as ageing populations are becoming a reality in many
+    countries. New unusual and disruptive food sources, such as cell-cultured or cultured meat, are considered from the point
+    of view of increasing the sustainability of the process by using agricultural waste as low-cost scaffolds for cultured
+    meat (Perreault et al. 2023), to the detail of the molecular scale in a review by Azhar et al. (2023) and specificities,
+    such as the impact of microplastics on fish muscle cell proliferation and differentiation (Sun et al. 2024). Other alternative
+    soilless cultures and carbon fixers, such as spirulina and chlorella microalgae as food ingredients with high nutritional
+    value, and proven sustainability, are covered in detail. In the study of Fratelli et al. (2023), the incorporation of
+    spirulina biomass (SB) and spirulina residual biomass (RB) into wheat bread after extraction of Cphycocyanin was explored.
+    They replaced 3% of wheat flour with either SB or RB to produce wheat bread with improved volume, high antioxidant capacity
+    while also reducing the risk/presence of chemical contaminants (i.e., heavy metals). Baking with these novel ingredients
+    also improved the digestibility of spirulina protein. Melcher et al. (2025) analysed and compared eight different commercial
+    Chlorella products from different EU suppliers based on the identity of the production strain, macro-and micronutrient
+    profiles, sensory properties, as well as microbial loads. The authors observed significant variations between white, yellow
+    and green Chlorella products and concluded that advancing nutrient-and sensory comparative data sets could be helpful
+    in the development of innovative foods. From a microbiological perspective, the novelty of screening natural compounds
+    for prophage induction in the control of pathogenic bacteria in food is extensively covered by the contribution of Tompkins
+    et al. (2025). The authors emphasized the need to find natural approaches to combat pathogenic bacteria in food, rooted
+    on the drive for clean-labels and the urge to maintain food safety. They proposed a high-throughput luminescent prophage
+    induction assay as a valuable tool for the initial screening of natural bioactive compounds that have the potential to
+    improve food safety and quality by inducing prophages. However, they recognised that further research is needed to understand
+    the mechanism of bacterial cell death and to establish optimal concentrations for prophage induction in the context of
+    food preservation. The manuscript of Bazhal and Koutchma (2022) discussed the Impact of science and technology development
+    in Ukraine on food security in the world. The solutions to enhance the stability of the grain and food supply are reviewed
+    while aiding in reducing food and grain losses, improving food safety, and developing novel processing technologies. Another
+    manuscript by Mottaleb and Govindan ( 2023) applied an ex-ante impact assessment procedure to examine the potential repercussions
+    of the Russia-Ukraine conflict on the consumption and wheat trade and food security. In order to avoid hunger and supply
+    shock from related disasters in the future, this study urges to search for alternative sources of grains, including wheat,
+    particularly by importdependent, resource-poor countries. All these contributions to the Future of Foods research topic
+    are novel and thoughtprovoking enough to attract your attention. Still, one manuscript, in the digital area remains, that
+    will definitely convince you that this topic gathers most of the key issues about the future of our food -Virtualisation
+    of food: applications and perspectives towards optimising food systems. In this mini-review, Chen et al. ( 2023) discussed
+    digital objects (models, ghosts and twins) as monitoring and improvement tools for food systems. By dissecting virtualisation
+    requirements, including data collection and analysis using complementary techniques reaching from Machine Learning to
+    physical models, the authors shed light on the applicability of digital objects at several levels, from product to distribution
+    channels and their dynamic, economical and effective roles to inform the design and performance of food products, manufacturing
+    processes and supply chain logistics to achieve healthy and sustainable food systems. The editors are certain that this
+    collection of articles is a must-read for any aspiring or established food scientist/technologist/engineer.'
+  venue: Frontiers in Food Science and Technology
+- title: Charting a New Frontier in Neurology with Artificial Intelligence
+  date: 2025-01
+  url: https://doi.org/10.64187/ain.2025010101
+  category: application
+  subcategory: ''
+  authors:
+  - Yun Guan
+  abstract: 'It is with great excitement and a deep sense of responsibility that I welcome you to the inaugural issue of AI
+    in Neurology! Over the past decade, we have witnessed the rapid transition of artificial intelligence (AI) from a theoretical
+    concept into a transformative force across multiple disciplines, especially in neurological research, diagnosis, and treatment.1–3
+    The potential of AI to decode the complexities of neural networks, enhance diagnostic accuracy, develop personalized treatment
+    strategies, and predict disease trajectories is vast. The intersection of AI and neurology is becoming a defining frontier
+    for both clinical practice and preclinical research! While AI is increasingly transforming the field of neurology, the
+    launch of AI in Neurology is both a response to this growing momentum and a catalyst for this transformation and for future
+    innovation. Our journal arrives at a pivotal moment in the evolution of both neuroscience and AI, where the convergence
+    of these two disciplines is poised to reshape our understanding of brain function, transform clinical practice and workflows,
+    and accelerate the development of novel diagnostics and therapeutic strategies that would ultimately benefit patients
+    suffering from neurological disorders. AI in Neurology is an international, peer-reviewed, Gold Open Access journal dedicated
+    to advancing the intersection of AI and neurology. Our mission is to explore and disseminate cutting-edge clinical and
+    pre-clinical research that leverages innovative AI and machine learning technologies to enhance the mechanistic understanding,
+    clinical diagnosis, and treatment of neurological disorders. The journal seeks to provide a platform for the latest innovations
+    in AI-driven applications across clinical and preclinical settings, fostering translational research and interdisciplinary
+    collaboration among neurologists, neuroscientists, biomedical engineers, computational and data scientists, and other
+    healthcare professionals. Machine learning models are complementing and enhancing human expertise in interpreting complex
+    neuroimaging data, with breakthroughs being made in brain–computer interfaces, early and more accurate predictions of
+    neurodegenerative diseases.2,4 Nevertheless, we are still in the early phase of this emerging era and have only just begun
+    to uncover the full potential of this transformative technology.4,5 Our mission is to provide a dedicated platform for
+    high-quality, interdisciplinary research that bridges the gap between computational innovation and neurological science.
+    Our scope covers, but is not limited to, the following topics: AI in Diagnostics, AI in Precision Medicine, AI in Neuroimaging,
+    Clinical Applications and Decision Support Systems, Neuroinformatics and Big Data, Bioengineering, as well as Ethics and
+    Regulation in AI for Neurology. As Editor-in-Chief, I am committed to upholding the highest standards of scientific integrity,
+    transparency, and inclusivity. It is my great honor and a privilege to collaborate with an exceptional editorial board
+    whose diverse expertise and unwavering commitment are vital to this journal’s success. Our editorial board, which keeps
+    growing, is composed of over 30 distinguished experts from around the world and with diverse expertise, reflecting the
+    global and collaborative spirit of this endeavor. Together, we aim to foster a community where clinicians, data scientists,
+    engineers, and neuroscientists can collaborate, challenge assumptions, and push the boundaries of what is possible. This
+    inaugural issue features a diverse array of contributions that exemplify the breadth and depth of the field. Each article
+    reflects the ingenuity and rigor that we hope will define this journal. AI in Neurology aims to be at the forefront of
+    this rapidly evolving field, promoting high-quality research that bridges the gap between AI methodologies and neurological
+    healthcare.3–5 Looking ahead, AI in Neurology will not only publish cutting-edge research but also serve as a forum for
+    dialogue and education. We will strive to foster dialogue and encourage multidisciplinary cooperation between algorithm
+    developers, technology experts, clinician neurologists, biomedical engineers, industry investors, and policymakers, not
+    only to advance technical capabilities but also to improve patient outcomes.3,4 I invite you to join us on this journey!
+    Whether you are a seasoned researcher, a clinician curious about AI, or a fellow student exploring the intersection of
+    technology and neuroscience, AI in Neurology is your journal. We envision this journal as a forum where computational
+    insight meets clinical need, driving a new era of precision neurology informed by AI, and committed to open science, innovation,
+    diversity of perspective, and clinical impact. Together, we will navigate new frontiers and shape a bright future for
+    neurology with AI, where innovation drives better outcomes for all patients! Thank you for your support!'
+  venue: AI in Neurology
