@@ -3,23 +3,23 @@
   {
    "id": "application",
    "name": "Applications",
-   "count": 207,
+   "count": 210,
    "trajectory": {
     "2023": 3,
-    "2024": 51,
+    "2024": 53,
     "2025": 50,
-    "2026": 103
+    "2026": 104
    },
    "momentum": {
     "id": "application",
     "name": "Application",
-    "total": 207,
-    "recent": 106,
+    "total": 210,
+    "recent": 107,
     "prior": 51,
-    "growth_pct": 107.8,
-    "recent_share": 0.512,
-    "papers_per_month": 8.8,
-    "score": 159.0
+    "growth_pct": 109.8,
+    "recent_share": 0.51,
+    "papers_per_month": 8.9,
+    "score": 160.8
    }
   },
   {
@@ -70,6 +70,11 @@
   }
  ],
  "subcategories": [
+  {
+   "id": "",
+   "name": "",
+   "count": 3
+  },
   {
    "id": "agentic",
    "name": "Agentic",
@@ -151,6 +156,16 @@
    "2023-12",
    "method",
    "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   ""
+  ],
+  [
+   "2024-01",
+   "application",
+   ""
   ],
   [
    "2024-01",
@@ -1416,12 +1431,17 @@
    "2026-11",
    "method",
    "agentic"
+  ],
+  [
+   "2026-12",
+   "application",
+   ""
   ]
  ],
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 59
+   "papers": 60
   },
   {
    "name": "Cambridge University Press eBooks",
@@ -1476,115 +1496,115 @@
    "papers": 2
   },
   {
-   "name": "International Journal for Research in Applied Science and Engineering Technology",
-   "papers": 1
+   "name": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+   "papers": 2
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "real-world",
-   "recent": 56,
-   "total": 79,
-   "burst_score": 1.44,
-   "recent_share": 0.4275
+   "recent": 57,
+   "total": 80,
+   "burst_score": 1.45,
+   "recent_share": 0.4318
   },
   {
    "keyword": "scalable",
    "recent": 7,
    "total": 10,
-   "burst_score": 1.42,
-   "recent_share": 0.0534
+   "burst_score": 1.43,
+   "recent_share": 0.053
   },
   {
    "keyword": "benchmark",
    "recent": 4,
    "total": 6,
-   "burst_score": 1.35,
-   "recent_share": 0.0305
+   "burst_score": 1.36,
+   "recent_share": 0.0303
   },
   {
    "keyword": "autonomous",
    "recent": 9,
    "total": 14,
    "burst_score": 1.31,
-   "recent_share": 0.0687
-  },
-  {
-   "keyword": "evaluation",
-   "recent": 22,
-   "total": 39,
-   "burst_score": 1.15,
-   "recent_share": 0.1679
+   "recent_share": 0.0682
   },
   {
    "keyword": "framework",
    "recent": 32,
    "total": 57,
    "burst_score": 1.14,
-   "recent_share": 0.2443
+   "recent_share": 0.2424
+  },
+  {
+   "keyword": "evaluation",
+   "recent": 22,
+   "total": 40,
+   "burst_score": 1.12,
+   "recent_share": 0.1667
   },
   {
    "keyword": "learning",
    "recent": 51,
-   "total": 95,
-   "burst_score": 1.09,
-   "recent_share": 0.3893
+   "total": 96,
+   "burst_score": 1.08,
+   "recent_share": 0.3864
   },
   {
    "keyword": "dataset",
    "recent": 11,
    "total": 21,
-   "burst_score": 1.06,
-   "recent_share": 0.084
+   "burst_score": 1.07,
+   "recent_share": 0.0833
   },
   {
    "keyword": "system",
-   "recent": 111,
-   "total": 222,
-   "burst_score": 1.02,
-   "recent_share": 0.8473
+   "recent": 112,
+   "total": 225,
+   "burst_score": 1.01,
+   "recent_share": 0.8485
   },
   {
    "keyword": "tool",
    "recent": 41,
-   "total": 83,
-   "burst_score": 1.0,
-   "recent_share": 0.313
+   "total": 84,
+   "burst_score": 0.99,
+   "recent_share": 0.3106
   },
   {
    "keyword": "application",
-   "recent": 100,
-   "total": 207,
+   "recent": 101,
+   "total": 210,
    "burst_score": 0.98,
-   "recent_share": 0.7634
+   "recent_share": 0.7652
   },
   {
    "keyword": "model",
-   "recent": 45,
-   "total": 95,
-   "burst_score": 0.96,
-   "recent_share": 0.3435
+   "recent": 46,
+   "total": 96,
+   "burst_score": 0.98,
+   "recent_share": 0.3485
   },
   {
    "keyword": "review",
    "recent": 40,
-   "total": 85,
-   "burst_score": 0.96,
-   "recent_share": 0.3053
+   "total": 86,
+   "burst_score": 0.95,
+   "recent_share": 0.303
   },
   {
    "keyword": "analysis",
-   "recent": 33,
-   "total": 72,
-   "burst_score": 0.93,
-   "recent_share": 0.2519
+   "recent": 34,
+   "total": 73,
+   "burst_score": 0.95,
+   "recent_share": 0.2576
   },
   {
    "keyword": "method",
    "recent": 47,
    "total": 113,
-   "burst_score": 0.84,
-   "recent_share": 0.3588
+   "burst_score": 0.85,
+   "recent_share": 0.3561
   }
  ]
 }

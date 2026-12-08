@@ -197,14 +197,14 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**266 papers** across **3 categories**.  
+**269 papers** across **3 categories**.  
 Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **207** | 106 | ████████████ |
+| application | **210** | 107 | ████████████ |
 | method | **50** | 25 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
@@ -217,36 +217,36 @@ Sources: **arXiv** 3 (1%).
 | 2018 | 1 | █░░░░░░░░░░░ |
 | 2020 | 2 | █░░░░░░░░░░░ |
 | 2023 | 6 | █░░░░░░░░░░░ |
-| 2024 | 64 | ██████░░░░░░ |
+| 2024 | 66 | ██████░░░░░░ |
 | 2025 | 62 | ██████░░░░░░ |
-| 2026 | 127 | ████████████ |
+| 2026 | 128 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Method | 50 | 2.1/mo | 50% | 177 |
-| Application | 207 | 8.8/mo | 51% | 159 |
+| Application | 210 | 8.9/mo | 51% | 161 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| real-world | 56 | 1.44 |
-| scalable | 7 | 1.42 |
-| benchmark | 4 | 1.35 |
+| real-world | 57 | 1.45 |
+| scalable | 7 | 1.43 |
+| benchmark | 4 | 1.36 |
 | autonomous | 9 | 1.31 |
-| evaluation | 22 | 1.15 |
 | framework | 32 | 1.14 |
-| learning | 51 | 1.09 |
-| dataset | 11 | 1.06 |
+| evaluation | 22 | 1.12 |
+| learning | 51 | 1.08 |
+| dataset | 11 | 1.07 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 59 |
+| Zenodo (CERN European Organization for Nuclear Research) | 60 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
@@ -261,6 +261,7 @@ Sources: **arXiv** 3 (1%).
 
 | Cell | Papers |
 |------|--------|
+| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 50 |

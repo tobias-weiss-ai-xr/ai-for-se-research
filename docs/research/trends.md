@@ -1,26 +1,26 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-06  
-**Window:** since 2025-12 — 131 of 266 papers
+**Generated:** 2026-12-08  
+**Window:** since 2025-12 — 132 of 269 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| real-world | 56 | 79 | 1.4× |
+| real-world | 57 | 80 | 1.5× |
 | scalable | 7 | 10 | 1.4× |
 | benchmark | 4 | 6 | 1.4× |
 | autonomous | 9 | 14 | 1.3× |
-| learning | 51 | 95 | 1.1× |
+| learning | 51 | 96 | 1.1× |
 | framework | 32 | 57 | 1.1× |
-| evaluation | 22 | 39 | 1.1× |
+| evaluation | 22 | 40 | 1.1× |
 | dataset | 11 | 21 | 1.1× |
-| system | 111 | 222 | 1.0× |
-| application | 100 | 207 | 1.0× |
-| model | 45 | 95 | 1.0× |
-| tool | 41 | 83 | 1.0× |
-| review | 40 | 85 | 1.0× |
-| analysis | 33 | 72 | 0.9× |
+| system | 112 | 225 | 1.0× |
+| application | 101 | 210 | 1.0× |
+| model | 46 | 96 | 1.0× |
+| tool | 41 | 84 | 1.0× |
+| review | 40 | 86 | 0.9× |
+| analysis | 34 | 73 | 0.9× |
 | method | 47 | 113 | 0.8× |
 
 ## 📈 Fastest-Growing Cells
@@ -30,5 +30,6 @@
 | `application/non-agentic` | 10 | 10 | 100% |
 | `method/agentic` | 25 | 50 | 50% |
 | `application/agentic` | 96 | 197 | 49% |
+| `application/` | 1 | 3 | 33% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
