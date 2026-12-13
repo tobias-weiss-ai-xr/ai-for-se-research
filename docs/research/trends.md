@@ -29,7 +29,6 @@
 |------|--------|-------|--------------|
 | `application/non-agentic` | 10 | 10 | 100% |
 | `method/agentic` | 24 | 49 | 49% |
-| `application/agentic` | 94 | 195 | 48% |
-| `application/` | 1 | 3 | 33% |
+| `application/agentic` | 95 | 198 | 48% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
