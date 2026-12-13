@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-08  
-**Corpus:** 269 papers across 3 categories
+**Generated:** 2026-12-13  
+**Corpus:** 266 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,12 +11,12 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 210 |
-| 2 | Methods & Architectures | 50 |
+| 1 | Applications | 208 |
+| 2 | Methods & Architectures | 49 |
 | 3 | Surveys & Taxonomies | 9 |
 
 **Time span:** 2012–2026 (median year 2023)
-**Dominant aspects:** Agentic (247), Non-Agentic (10), Hybrid (9)
+**Dominant aspects:** Agentic (244), Non-Agentic (10), Hybrid (9)
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Method | 50 | 25 | 11 | +127% | 50% | 2.1 |
-| Application | 210 | 107 | 51 | +110% | 51% | 8.9 |
+| Method | 49 | 24 | 11 | +118% | 49% | 2.0 |
+| Application | 208 | 105 | 51 | +106% | 50% | 8.8 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -37,8 +37,8 @@
 | `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
-| `method/agentic` | 50 |
-| `application/agentic` | 197 |
+| `method/agentic` | 49 |
+| `application/agentic` | 195 |
 
 ---
 
@@ -47,7 +47,7 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 210 papers
+**Corpus size:** 208 papers
 
 **Recent papers:**
 
@@ -59,13 +59,13 @@
 
 ### Methods & Architectures (`method`)
 
-**Corpus size:** 50 papers
+**Corpus size:** 49 papers
 
 **Recent papers:**
 
-- [2026-11] Snoika Foundation: Enterprise Architecture Specification & Benchmark Report (2026) — https://doi.org/10.6084/m9.figshare.35147899
 - [2026-11] A Practitioner Framework for Evaluating Search Engine Optimization (SEO) Service Providers: Cri — https://doi.org/10.5281/zenodo.24492714
 - [2026-10] An Architectural Approach to Level Design — https://doi.org/10.1201/9781003607212
+- [2026-10] Editorial — https://doi.org/10.3897/jucs.220760
 
 ---
 
