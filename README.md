@@ -197,15 +197,15 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**266 papers** across **3 categories**.  
+**277 papers** across **3 categories**.  
 Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **208** | 105 | ████████████ |
-| method | **49** | 24 | ███░░░░░░░░░ |
+| application | **218** | 110 | ████████████ |
+| method | **50** | 25 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -217,54 +217,55 @@ Sources: **arXiv** 3 (1%).
 | 2018 | 1 | █░░░░░░░░░░░ |
 | 2020 | 2 | █░░░░░░░░░░░ |
 | 2023 | 6 | █░░░░░░░░░░░ |
-| 2024 | 66 | ██████░░░░░░ |
-| 2025 | 62 | ██████░░░░░░ |
-| 2026 | 125 | ████████████ |
+| 2024 | 69 | ██████░░░░░░ |
+| 2025 | 64 | ██████░░░░░░ |
+| 2026 | 131 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Method | 49 | 2.0/mo | 49% | 167 |
-| Application | 208 | 8.8/mo | 50% | 156 |
+| Method | 50 | 2.1/mo | 50% | 177 |
+| Application | 218 | 9.2/mo | 50% | 158 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| real-world | 57 | 1.47 |
+| real-world | 57 | 1.44 |
 | scalable | 7 | 1.44 |
-| autonomous | 9 | 1.33 |
-| benchmark | 3 | 1.24 |
-| framework | 30 | 1.12 |
-| evaluation | 21 | 1.11 |
-| learning | 51 | 1.1 |
-| dataset | 11 | 1.08 |
+| benchmark | 4 | 1.37 |
+| autonomous | 9 | 1.32 |
+| evaluation | 23 | 1.15 |
+| framework | 32 | 1.11 |
+| learning | 51 | 1.09 |
+| dataset | 12 | 1.07 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 60 |
+| Zenodo (CERN European Organization for Nuclear Research) | 62 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
 | IntechOpen eBooks | 5 |
+| Figshare | 3 |
 | Wiley eBooks | 3 |
 | ASEE Annual Conference & Exposition | 3 |
 | Iterative International Publishers eBooks | 2 |
 | De Gruyter eBooks | 2 |
-| Figshare | 2 |
 
 ### Research gaps (thinnest cells)
 
 | Cell | Papers |
 |------|--------|
+| `method/` | 1 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
+| `application/` | 10 |
 | `method/agentic` | 49 |
-| `application/agentic` | 198 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 
