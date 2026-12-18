@@ -71,14 +71,9 @@
  ],
  "subcategories": [
   {
-   "id": "",
-   "name": "",
-   "count": 9
-  },
-  {
    "id": "agentic",
    "name": "Agentic",
-   "count": 247
+   "count": 256
   },
   {
    "id": "hybrid",
@@ -335,12 +330,12 @@
   [
    "2024-05",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2024-05",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2024-05",
@@ -430,7 +425,7 @@
   [
    "2024-09",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2024-09",
@@ -505,7 +500,7 @@
   [
    "2025-01",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2025-01",
@@ -660,7 +655,7 @@
   [
    "2025-06",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2025-06",
@@ -1405,7 +1400,7 @@
   [
    "2026-11",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-11",
@@ -1445,7 +1440,7 @@
   [
    "2026-11",
    "method",
-   ""
+   "agentic"
   ],
   [
    "2026-11",
@@ -1455,12 +1450,12 @@
   [
    "2026-12",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-12",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-12",

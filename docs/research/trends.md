@@ -28,9 +28,7 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `application/non-agentic` | 10 | 10 | 100% |
-| `method/` | 1 | 1 | 100% |
-| `method/agentic` | 24 | 49 | 49% |
-| `application/agentic` | 95 | 198 | 48% |
-| `application/` | 3 | 8 | 38% |
+| `method/agentic` | 25 | 50 | 50% |
+| `application/agentic` | 98 | 206 | 48% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
