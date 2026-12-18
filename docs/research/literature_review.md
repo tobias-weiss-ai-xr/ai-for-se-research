@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-18  
-**Corpus:** 277 papers across 3 categories
+**Corpus:** 275 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,12 +11,12 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 218 |
+| 1 | Applications | 216 |
 | 2 | Methods & Architectures | 50 |
 | 3 | Surveys & Taxonomies | 9 |
 
 **Time span:** 2012–2026 (median year 2023)
-**Dominant aspects:** Agentic (247),  (11), Non-Agentic (10)
+**Dominant aspects:** Agentic (247), Non-Agentic (10), Hybrid (9)
 
 ---
 
@@ -25,7 +25,7 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Method | 50 | 25 | 11 | +127% | 50% | 2.1 |
-| Application | 218 | 110 | 53 | +108% | 50% | 9.2 |
+| Application | 216 | 108 | 53 | +104% | 50% | 9.0 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -35,9 +35,9 @@
 | Cell | Papers |
 |------|--------:|
 | `method/` | 1 |
+| `application/` | 8 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
-| `application/` | 10 |
 | `method/agentic` | 49 |
 | `application/agentic` | 198 |
 
@@ -48,7 +48,7 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 218 papers
+**Corpus size:** 216 papers
 
 **Recent papers:**
 
