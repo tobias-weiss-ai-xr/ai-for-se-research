@@ -197,15 +197,15 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**278 papers** across **3 categories**.  
+**284 papers** across **3 categories**.  
 Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **219** | 111 | ████████████ |
-| method | **50** | 25 | ███░░░░░░░░░ |
+| application | **223** | 115 | ████████████ |
+| method | **52** | 27 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -219,34 +219,34 @@ Sources: **arXiv** 3 (1%).
 | 2023 | 6 | █░░░░░░░░░░░ |
 | 2024 | 69 | ██████░░░░░░ |
 | 2025 | 64 | ██████░░░░░░ |
-| 2026 | 132 | ████████████ |
+| 2026 | 138 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Method | 50 | 2.1/mo | 50% | 177 |
-| Application | 219 | 9.2/mo | 51% | 160 |
+| Method | 52 | 2.2/mo | 52% | 197 |
+| Application | 223 | 9.6/mo | 52% | 169 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| real-world | 58 | 1.45 |
-| scalable | 7 | 1.43 |
-| autonomous | 10 | 1.36 |
-| benchmark | 4 | 1.36 |
-| evaluation | 24 | 1.17 |
-| learning | 52 | 1.1 |
-| framework | 31 | 1.09 |
-| dataset | 12 | 1.07 |
+| benchmark | 5 | 1.43 |
+| real-world | 58 | 1.41 |
+| scalable | 7 | 1.4 |
+| autonomous | 10 | 1.33 |
+| evaluation | 24 | 1.14 |
+| framework | 33 | 1.1 |
+| learning | 53 | 1.08 |
+| dataset | 12 | 1.04 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 62 |
+| Zenodo (CERN European Organization for Nuclear Research) | 66 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
@@ -263,8 +263,8 @@ Sources: **arXiv** 3 (1%).
 |------|--------|
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
-| `method/agentic` | 50 |
-| `application/agentic` | 209 |
+| `method/agentic` | 52 |
+| `application/agentic` | 213 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

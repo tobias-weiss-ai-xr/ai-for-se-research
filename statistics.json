@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 278,
+    "total_papers": 284,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 3,
@@ -15,12 +15,12 @@
     }
   },
   "by_category": {
-    "application": 219,
-    "method": 50,
+    "application": 223,
+    "method": 52,
     "survey": 9
   },
   "by_subcategory": {
-    "agentic": 259,
+    "agentic": 265,
     "hybrid": 9,
     "non-agentic": 10
   },
@@ -32,15 +32,19 @@
     "2023": 6,
     "2024": 69,
     "2025": 64,
-    "2026": 132
+    "2026": 138
   },
   "by_cell": {
-    "application/agentic": 209,
-    "method/agentic": 50,
+    "application/agentic": 213,
+    "method/agentic": 52,
     "application/non-agentic": 10,
     "survey/hybrid": 9
   },
   "emerging_themes_12m": [
+    {
+      "keyword": "benchmark",
+      "papers": 5
+    },
     {
       "keyword": "real-world",
       "papers": 58
@@ -54,20 +58,16 @@
       "papers": 10
     },
     {
-      "keyword": "benchmark",
-      "papers": 4
-    },
-    {
       "keyword": "evaluation",
       "papers": 24
     },
     {
-      "keyword": "learning",
-      "papers": 52
+      "keyword": "framework",
+      "papers": 33
     },
     {
-      "keyword": "framework",
-      "papers": 31
+      "keyword": "learning",
+      "papers": 53
     },
     {
       "keyword": "dataset",
@@ -75,35 +75,35 @@
     },
     {
       "keyword": "system",
-      "papers": 116
+      "papers": 121
     },
     {
       "keyword": "tool",
-      "papers": 43
+      "papers": 44
     }
   ],
   "momentum": [
     {
       "id": "method",
       "name": "Method",
-      "total": 50,
-      "recent": 25,
+      "total": 52,
+      "recent": 27,
       "prior": 11,
-      "growth_pct": 127.3,
-      "recent_share": 0.5,
-      "papers_per_month": 2.1,
-      "score": 177.3
+      "growth_pct": 145.5,
+      "recent_share": 0.519,
+      "papers_per_month": 2.2,
+      "score": 197.4
     },
     {
       "id": "application",
       "name": "Application",
-      "total": 219,
-      "recent": 111,
+      "total": 223,
+      "recent": 115,
       "prior": 53,
-      "growth_pct": 109.4,
-      "recent_share": 0.507,
-      "papers_per_month": 9.2,
-      "score": 160.1
+      "growth_pct": 117.0,
+      "recent_share": 0.516,
+      "papers_per_month": 9.6,
+      "score": 168.6
     },
     {
       "id": "survey",
@@ -122,13 +122,13 @@
       "2023": 3,
       "2024": 56,
       "2025": 52,
-      "2026": 108
+      "2026": 112
     },
     "method": {
       "2023": 2,
       "2024": 13,
       "2025": 11,
-      "2026": 24
+      "2026": 26
     },
     "survey": {
       "2012": 3,
@@ -141,120 +141,120 @@
   },
   "keyword_bursts": [
     {
+      "keyword": "benchmark",
+      "recent": 5,
+      "total": 7,
+      "burst_score": 1.43,
+      "recent_share": 0.0352
+    },
+    {
       "keyword": "real-world",
       "recent": 58,
       "total": 82,
-      "burst_score": 1.45,
-      "recent_share": 0.4265
+      "burst_score": 1.41,
+      "recent_share": 0.4085
     },
     {
       "keyword": "scalable",
       "recent": 7,
       "total": 10,
-      "burst_score": 1.43,
-      "recent_share": 0.0515
+      "burst_score": 1.4,
+      "recent_share": 0.0493
     },
     {
       "keyword": "autonomous",
       "recent": 10,
       "total": 15,
-      "burst_score": 1.36,
-      "recent_share": 0.0735
-    },
-    {
-      "keyword": "benchmark",
-      "recent": 4,
-      "total": 6,
-      "burst_score": 1.36,
-      "recent_share": 0.0294
+      "burst_score": 1.33,
+      "recent_share": 0.0704
     },
     {
       "keyword": "evaluation",
       "recent": 24,
       "total": 42,
-      "burst_score": 1.17,
-      "recent_share": 0.1765
-    },
-    {
-      "keyword": "learning",
-      "recent": 52,
-      "total": 97,
-      "burst_score": 1.1,
-      "recent_share": 0.3824
+      "burst_score": 1.14,
+      "recent_share": 0.169
     },
     {
       "keyword": "framework",
-      "recent": 31,
-      "total": 58,
-      "burst_score": 1.09,
-      "recent_share": 0.2279
+      "recent": 33,
+      "total": 60,
+      "burst_score": 1.1,
+      "recent_share": 0.2324
+    },
+    {
+      "keyword": "learning",
+      "recent": 53,
+      "total": 98,
+      "burst_score": 1.08,
+      "recent_share": 0.3732
     },
     {
       "keyword": "dataset",
       "recent": 12,
       "total": 23,
-      "burst_score": 1.07,
-      "recent_share": 0.0882
+      "burst_score": 1.04,
+      "recent_share": 0.0845
     },
     {
       "keyword": "system",
-      "recent": 116,
-      "total": 234,
+      "recent": 121,
+      "total": 239,
       "burst_score": 1.01,
-      "recent_share": 0.8529
+      "recent_share": 0.8521
     },
     {
       "keyword": "tool",
-      "recent": 43,
-      "total": 88,
-      "burst_score": 1.0,
-      "recent_share": 0.3162
+      "recent": 44,
+      "total": 89,
+      "burst_score": 0.99,
+      "recent_share": 0.3099
     },
     {
       "keyword": "application",
-      "recent": 105,
-      "total": 218,
+      "recent": 109,
+      "total": 222,
       "burst_score": 0.98,
-      "recent_share": 0.7721
+      "recent_share": 0.7676
     },
     {
       "keyword": "model",
-      "recent": 50,
-      "total": 104,
+      "recent": 52,
+      "total": 106,
       "burst_score": 0.98,
-      "recent_share": 0.3676
+      "recent_share": 0.3662
     },
     {
       "keyword": "analysis",
-      "recent": 36,
-      "total": 77,
+      "recent": 38,
+      "total": 79,
       "burst_score": 0.96,
-      "recent_share": 0.2647
+      "recent_share": 0.2676
     },
     {
       "keyword": "review",
-      "recent": 41,
-      "total": 88,
-      "burst_score": 0.95,
-      "recent_share": 0.3015
+      "recent": 42,
+      "total": 89,
+      "burst_score": 0.94,
+      "recent_share": 0.2958
     },
     {
       "keyword": "method",
-      "recent": 50,
-      "total": 118,
-      "burst_score": 0.87,
-      "recent_share": 0.3676
+      "recent": 53,
+      "total": 121,
+      "burst_score": 0.88,
+      "recent_share": 0.3732
     }
   ],
   "source_breakdown": {
     "arxiv": 3,
-    "doi": 257,
+    "doi": 263,
     "other": 18
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 62
+      "papers": 66
     },
     {
       "name": "Cambridge University Press eBooks",
@@ -325,11 +325,11 @@
       },
       {
         "cell": "method/agentic",
-        "papers": 50
+        "papers": 52
       },
       {
         "cell": "application/agentic",
-        "papers": 209
+        "papers": 213
       }
     ],
     "white_space": [
