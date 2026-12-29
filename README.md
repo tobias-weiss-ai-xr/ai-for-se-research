@@ -263,6 +263,7 @@ Sources: **arXiv** 3 (1%).
 |------|--------|
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
+| `application/` | 21 |
 | `method/agentic` | 52 |
 | `application/agentic` | 232 |
 

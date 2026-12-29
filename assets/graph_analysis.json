@@ -71,6 +71,11 @@
  ],
  "subcategories": [
   {
+   "id": "",
+   "name": "",
+   "count": 21
+  },
+  {
    "id": "agentic",
    "name": "Agentic",
    "count": 284
@@ -235,6 +240,16 @@
   [
    "2024-02",
    "application",
+   ""
+  ],
+  [
+   "2024-02",
+   "application",
+   ""
+  ],
+  [
+   "2024-02",
+   "application",
    "agentic"
   ],
   [
@@ -340,6 +355,11 @@
   [
    "2024-05",
    "application",
+   ""
+  ],
+  [
+   "2024-05",
+   "application",
    "agentic"
   ],
   [
@@ -376,6 +396,11 @@
    "2024-05",
    "method",
    "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   ""
   ],
   [
    "2024-06",
@@ -620,6 +645,11 @@
   [
    "2025-02",
    "application",
+   ""
+  ],
+  [
+   "2025-02",
+   "application",
    "agentic"
   ],
   [
@@ -641,6 +671,11 @@
    "2025-02",
    "method",
    "agentic"
+  ],
+  [
+   "2025-03",
+   "application",
+   ""
   ],
   [
    "2025-03",
@@ -715,6 +750,11 @@
   [
    "2025-07",
    "application",
+   ""
+  ],
+  [
+   "2025-07",
+   "application",
    "agentic"
   ],
   [
@@ -770,6 +810,11 @@
   [
    "2025-09",
    "application",
+   ""
+  ],
+  [
+   "2025-09",
+   "application",
    "agentic"
   ],
   [
@@ -860,7 +905,17 @@
   [
    "2026-01",
    "application",
-   "agentic"
+   ""
+  ],
+  [
+   "2026-01",
+   "application",
+   ""
+  ],
+  [
+   "2026-01",
+   "application",
+   ""
   ],
   [
    "2026-01",
@@ -930,22 +985,7 @@
   [
    "2026-01",
    "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
+   "agentic"
   ],
   [
    "2026-01",
@@ -974,8 +1014,23 @@
   ],
   [
    "2026-01",
-   "method",
-   "agentic"
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
   ],
   [
    "2026-01",
@@ -988,6 +1043,11 @@
    "agentic"
   ],
   [
+   "2026-01",
+   "method",
+   "agentic"
+  ],
+  [
    "2026-02",
    "application",
    "agentic"
@@ -1240,6 +1300,16 @@
   [
    "2026-04",
    "application",
+   ""
+  ],
+  [
+   "2026-04",
+   "application",
+   ""
+  ],
+  [
+   "2026-04",
+   "application",
    "agentic"
   ],
   [
@@ -1341,6 +1411,11 @@
    "2026-05",
    "method",
    "agentic"
+  ],
+  [
+   "2026-06",
+   "application",
+   ""
   ],
   [
    "2026-06",
@@ -1405,7 +1480,7 @@
   [
    "2026-08",
    "application",
-   "agentic"
+   ""
   ],
   [
    "2026-08",
@@ -1418,6 +1493,11 @@
    "agentic"
   ],
   [
+   "2026-08",
+   "application",
+   "agentic"
+  ],
+  [
    "2026-09",
    "application",
    "agentic"
@@ -1456,6 +1536,11 @@
    "2026-09",
    "method",
    "agentic"
+  ],
+  [
+   "2026-10",
+   "application",
+   ""
   ],
   [
    "2026-10",
@@ -1500,6 +1585,21 @@
   [
    "2026-11",
    "application",
+   ""
+  ],
+  [
+   "2026-11",
+   "application",
+   ""
+  ],
+  [
+   "2026-11",
+   "application",
+   ""
+  ],
+  [
+   "2026-11",
+   "application",
    "agentic"
   ],
   [
@@ -1561,6 +1661,16 @@
    "2026-11",
    "method",
    "agentic"
+  ],
+  [
+   "2026-12",
+   "application",
+   ""
+  ],
+  [
+   "2026-12",
+   "application",
+   ""
   ],
   [
    "2026-12",
