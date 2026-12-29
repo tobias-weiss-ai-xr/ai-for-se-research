@@ -28,7 +28,6 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `application/non-agentic` | 10 | 10 | 100% |
-| `application/` | 13 | 21 | 62% |
 | `method/agentic` | 27 | 52 | 52% |
 | `application/agentic` | 116 | 232 | 50% |
 
