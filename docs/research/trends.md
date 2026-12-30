@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-29  
-**Window:** since 2025-12 — 153 of 303 papers
+**Generated:** 2026-12-30  
+**Window:** since 2025-12 — 154 of 304 papers
 
 ## 🔥 Keyword Bursts
 
@@ -15,10 +15,10 @@
 | learning | 60 | 107 | 1.1× |
 | framework | 36 | 64 | 1.1× |
 | dataset | 14 | 25 | 1.1× |
-| system | 132 | 258 | 1.0× |
-| application | 120 | 241 | 1.0× |
+| system | 133 | 259 | 1.0× |
+| application | 121 | 242 | 1.0× |
 | model | 58 | 115 | 1.0× |
-| tool | 49 | 99 | 1.0× |
+| tool | 50 | 100 | 1.0× |
 | analysis | 44 | 88 | 1.0× |
 | method | 60 | 132 | 0.9× |
 | review | 48 | 101 | 0.9× |
@@ -29,6 +29,6 @@
 |------|--------|-------|--------------|
 | `application/non-agentic` | 10 | 10 | 100% |
 | `method/agentic` | 27 | 52 | 52% |
-| `application/agentic` | 116 | 232 | 50% |
+| `application/agentic` | 117 | 233 | 50% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

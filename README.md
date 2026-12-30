@@ -197,14 +197,14 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**303 papers** across **3 categories**.  
+**304 papers** across **3 categories**.  
 Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **242** | 126 | ████████████ |
+| application | **243** | 127 | ████████████ |
 | method | **52** | 27 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
@@ -219,14 +219,14 @@ Sources: **arXiv** 3 (1%).
 | 2023 | 6 | █░░░░░░░░░░░ |
 | 2024 | 73 | ██████░░░░░░ |
 | 2025 | 68 | █████░░░░░░░ |
-| 2026 | 149 | ████████████ |
+| 2026 | 150 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Method | 52 | 2.2/mo | 52% | 197 |
-| Application | 242 | 10.5/mo | 52% | 173 |
+| Application | 243 | 10.6/mo | 52% | 175 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
@@ -236,7 +236,7 @@ Sources: **arXiv** 3 (1%).
 | benchmark | 7 | 1.54 |
 | scalable | 8 | 1.44 |
 | real-world | 63 | 1.43 |
-| evaluation | 28 | 1.21 |
+| evaluation | 28 | 1.2 |
 | autonomous | 10 | 1.16 |
 | learning | 60 | 1.11 |
 | framework | 36 | 1.11 |
@@ -246,7 +246,7 @@ Sources: **arXiv** 3 (1%).
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 76 |
+| Zenodo (CERN European Organization for Nuclear Research) | 77 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
@@ -264,7 +264,7 @@ Sources: **arXiv** 3 (1%).
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 52 |
-| `application/agentic` | 232 |
+| `application/agentic` | 233 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 
