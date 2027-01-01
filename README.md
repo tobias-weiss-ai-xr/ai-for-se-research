@@ -204,8 +204,8 @@ Sources: **arXiv** 3 (1%).
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **244** | 128 | ████████████ |
-| method | **52** | 27 | ███░░░░░░░░░ |
+| application | **244** | 125 | ████████████ |
+| method | **52** | 26 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -225,22 +225,22 @@ Sources: **arXiv** 3 (1%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Method | 52 | 2.2/mo | 52% | 197 |
-| Application | 244 | 10.7/mo | 52% | 177 |
+| Method | 52 | 2.2/mo | 50% | 186 |
+| Application | 244 | 10.4/mo | 51% | 174 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| benchmark | 8 | 1.57 |
-| scalable | 8 | 1.43 |
-| real-world | 63 | 1.42 |
-| evaluation | 29 | 1.21 |
-| autonomous | 10 | 1.16 |
-| framework | 36 | 1.11 |
-| learning | 60 | 1.1 |
-| dataset | 14 | 1.1 |
+| benchmark | 8 | 1.62 |
+| real-world | 61 | 1.42 |
+| evaluation | 28 | 1.2 |
+| dataset | 14 | 1.13 |
+| scalable | 6 | 1.1 |
+| learning | 58 | 1.09 |
+| framework | 34 | 1.07 |
+| autonomous | 9 | 1.07 |
 
 ### Top venues
 
@@ -266,7 +266,7 @@ Sources: **arXiv** 3 (1%).
 | `method/agentic` | 52 |
 | `application/agentic` | 234 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
